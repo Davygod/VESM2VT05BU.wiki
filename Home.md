@@ -63,7 +63,7 @@
 29. [Uln2003 Stepper motor driver](https://www.electronicoscaldas.com/datasheet/ULN2003A-PCB.pdf)
 30. [Stepper Motor](http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/stepper-motors/specifications)
 31. [1 digit 7-segment display](https://e-radionica.com/productdata/LD3361BS.pdf)
-32. [4 digit 7-segment display](file:///C:/Users/david/Downloads/sunrom-879741.pdf)
+32. [4 digit 7-segment display](https://cdn-shop.adafruit.com/datasheets/BL-Q39A-42.PDF)
 33. [USB Cable](https://en.wikipedia.org/wiki/USB)
 34. [Remote](https://www.engr.colostate.edu/ECE251/Labs/Independent%20Projects/Datasheets/IR%20Remote%20Control.pdf)
 35. [Joystick](http://www.energiazero.org/arduino_sensori/joystick_module.pdf)
