@@ -77,5 +77,5 @@
 43. [Adapter](https://playground.arduino.cc/Learning/WhatAdapter/)
 44. [Breadboard expension board](https://www.jameco.com/Jameco/Products/ProdDS/2284407.pdf)
 45. [Matrix display](https://components101.com/displays/8x8-led-matrix-module)
-46. [Rotary Knob (Potentiometer)](https://www.electroschematics.com/rotary-encoder-arduino/)
+46. [Rotary Knob (Potentiometer)](https://en.wikipedia.org/wiki/Potentiometer)
 47. [Jumper Wire](https://en.wikipedia.org/wiki/Jump_wire)
