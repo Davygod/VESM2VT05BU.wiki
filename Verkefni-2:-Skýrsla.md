@@ -1,0 +1,2 @@
+_17.2.2020_
+Dagurinn byrjaði illa vegna þess að ég gleymdi Arduino-settinu í annað skipti þessara annar. Góðu fréttirnar eru allavega að við þurftum ekki að lóða strax vegna þess að við verðum ekki komin með veróborð fyrr en síðar. En þangað til þurfum við að vinna við kóðann og uppsetningu.
