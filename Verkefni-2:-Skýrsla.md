@@ -1,2 +1,2 @@
-* [Kóðinn](VESM2VT05BU/verkefni2/verkefni2.ino)
-* [Myndband](VESM2VT05BU/verkefni2/myndband)
+* [Kóðinn](verkefni2.ino)
+* [Myndband](myndband)
