@@ -1,2 +1,2 @@
-* [Kóðinn](C:\Users\david\Documents\Arduino\verkefni2\verkefni2.ino)
+* [Kóðinn](verkefni2/verkefni2.ino)
 * [Myndband](myndband)
