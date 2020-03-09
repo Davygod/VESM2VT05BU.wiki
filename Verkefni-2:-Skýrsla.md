@@ -1,4 +1,5 @@
 * [Kóðinn](https://github.com/Davygod/VESM2VT05BU/blob/master/verkefni2/verkefni2.ino)
 * [3D-teikning]()
-* [Ljósmynd af lóðun]()
+* [Ljósmynd af lóðun undir](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_undir.jpg)
+* [Ljósmynd af lóðun yfir](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_yfir.jpg)
 * [Myndband](myndband)
