@@ -12,5 +12,5 @@
 * Vandamál 4: 3D-hönnunin
 
 ## Sérstakar þakkir fyrir aðstoð:
-* Benedikt Aron: útskrifaður
-* Hrólfur: jafningaaðstoð
+* Benedikt Aron: lóðun
+* Hrólfur: kóðun og 3D-hönnun
