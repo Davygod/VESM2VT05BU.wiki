@@ -2,4 +2,4 @@
 * [3D-teikning]()
 * [Ljósmynd af lóðun undir](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_undir.jpg)
 * [Ljósmynd af lóðun yfir](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_yfir.jpg)
-* [Myndband](myndband)
+* [Myndband af virkni](https://www.youtube.com/watch?v=3ZLKRZvny1E&feature=youtu.be)
