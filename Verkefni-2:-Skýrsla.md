@@ -13,4 +13,4 @@
 
 ## Sérstakar þakkir fyrir aðstoð:
 * Benedikt Aron: lóðun
-* Hrólfur: kóðun og 3D-hönnun
+* Hrólfur: kóðun og tengingar, og 3D-hönnun
