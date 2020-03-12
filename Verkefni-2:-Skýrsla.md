@@ -8,7 +8,7 @@
 # Skýrsla
 * Vandamál 1: Upprunalega var kóðinn kominn af öðru verkefni tengt [8x8-matrix](https://www.arduino.cc/en/Tutorial/RowColumnScanning) en matrixinn sem ég notaði hafði öðruvísi keyrslu: LOW og HIGH þurfti að víxlast fyrir ROW og COLUMN fyrir kóðann að virka
 * Vandamál 2: Bætingin fyrir Joystick tók tíma að búa til samkvæmt [lýsingu fyrir _kóðun og virkni_](https://github.com/GunnarThorunnarson/VESM2VT05BU/blob/master/verkefni/verkefni2.md) þ.e.a.s. "blikkandi ljósið"
-* Vandamál 3: Lóðunin þurfti að vera eins nákvæm og hægt væri þannig að tengingarnar væru svipuð og á brauðbrettinu en eitthvað gleymdist með víratengingarnar þannig að kóðinn keyrði ekki rétt
+* Vandamál 3: Lóðunin þurfti að vera eins nákvæm og hægt væri þannig að tengingarnar væru svipuð og á brauðbrettinu en það komu tafir á vinnslu því að vírarnir voru að tengjast við hvorn annann (því var ekki greint fyrr en síðar)
 * Vandamál 4: 3D-hönnunin
 
 ## Sérstakar þakkir fyrir aðstoð:
