@@ -9,7 +9,7 @@
 * **Hindrun 1:** Upprunalega var kóðinn kominn af öðru verkefni tengt [8x8-matrix](https://www.arduino.cc/en/Tutorial/RowColumnScanning) en matrixinn sem ég notaði hafði öðruvísi keyrslu: LOW og HIGH þurfti að víxlast fyrir ROW og COLUMN fyrir kóðann að virka
 * **Hindrun 2:** Bætingin fyrir Joystick tók tíma að búa til samkvæmt [lýsingu fyrir _kóðun og virkni_](https://github.com/GunnarThorunnarson/VESM2VT05BU/blob/master/verkefni/verkefni2.md) þ.e.a.s. "blikkandi ljósið"
 * **Hindrun 3:** Lóðunin þurfti að vera eins nákvæm og hægt væri þannig að tengingarnar væru svipuð og á brauðbrettinu en það komu tafir á vinnslu því að vírarnir voru að tengjast við hvorn annann en því var ekki greint fyrr en síðar
-* **Hindrun 4:** 3D-hönnunin er erfið vegna þess að það þarf að hafa kassann nógu stórann fyrir veroborðið að komast nákvæmlega í og svo þurfti að búa til vegg-rými og hólf til að skrúfa kassann í
+* **Hindrun 4:** 3D-hönnunin er erfið vegna þess að það þarf að hafa kassann nógu stórann fyrir veroborðið að komast nákvæmlega í og svo þurfti að búa til vegg-rými og hólf fyrir skrúfur fyrir lokið
 
 ## Sérstakar þakkir fyrir aðstoð:
 * Benedikt Aron: lóðun
