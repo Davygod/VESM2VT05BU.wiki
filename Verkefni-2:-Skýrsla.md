@@ -1,5 +1,5 @@
 * [Kóðinn](https://github.com/Davygod/VESM2VT05BU/blob/master/verkefni2/verkefni2.ino)
-* [3D-teikning](https://www.tinkercad.com/things/8PQL2NCPP6R-dazzling-gogo/edit?sharecode=uW_8Sd-dktQmejDlHcB3zSthMA9tn3EheAfKjgqd7a0=)
+* [3D-teikning](https://github.com/Davygod/VESM2VT05BU/blob/master/verkefni2/Dazzling%20Gogo%20(6).stl)
 * [Ljósmynd af lóðun (undirlag)](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_undir.jpg)
 * [Ljósmynd af lóðun (yfirlag)](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_yfir.jpg)
 * [Myndband af virkni kóðanns í Arduino](https://www.youtube.com/watch?v=3ZLKRZvny1E&feature=youtu.be)
