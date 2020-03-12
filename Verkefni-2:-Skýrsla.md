@@ -1,9 +1,9 @@
 * [Kóðinn](https://github.com/Davygod/VESM2VT05BU/blob/master/verkefni2/verkefni2.ino)
-* [3D-teikning]()
+* [3D-teikning](https://www.tinkercad.com/things/8PQL2NCPP6R-dazzling-gogo/edit?sharecode=uW_8Sd-dktQmejDlHcB3zSthMA9tn3EheAfKjgqd7a0=)
 * [Ljósmynd af lóðun (undirlag)](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_undir.jpg)
 * [Ljósmynd af lóðun (yfirlag)](https://raw.githubusercontent.com/Davygod/VESM2VT05BU/master/verkefni2/verobord_yfir.jpg)
 * [Myndband af virkni kóðanns í Arduino](https://www.youtube.com/watch?v=3ZLKRZvny1E&feature=youtu.be)
-* [Myndband af virkni kóðanns á veróborði]()
+* [Myndband af virkni kóðanns á veróborði](https://www.youtube.com/watch?v=wt2Vqki2Y8Y&feature=youtu.be)
 
 # Skýrsla
 * Vandamál 1: Upprunalega var kóðinn kominn af öðru verkefni tengt [8x8-matrix](https://www.arduino.cc/en/Tutorial/RowColumnScanning) en matrixinn sem ég notaði hafði öðruvísi keyrslu: LOW og HIGH þurfti að víxlast fyrir ROW og COLUMN fyrir kóðann að virka
